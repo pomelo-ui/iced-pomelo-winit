@@ -3,7 +3,7 @@ name = "iced_winit"
 version = "0.14.0"
 edition = "2021"
 description = "The Pomelo OS host for iced, under the name iced's facade asks for: the event loop, the panel's buffers and fonts — the place iced_winit occupies on a desktop"
-license = "GPL-3.0-only"
+license = "Apache-2.0"
 repository = "https://github.com/pomelos-on-sale/iced-pomelo-winit"
 
 [features]

@@ -70,5 +70,5 @@ fills a gap. See [`pomelo-font`](https://github.com/pomelos-on-sale/pomelo-font)
 
 ## Licence
 
-GPL-3.0-only — see [`LICENSE`](LICENSE).
+Apache-2.0 — see [`LICENSE`](LICENSE).
 
